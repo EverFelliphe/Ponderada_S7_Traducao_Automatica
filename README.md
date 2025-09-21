@@ -1,0 +1,1 @@
+# Ponderada_S7_Traducao_Automatica
